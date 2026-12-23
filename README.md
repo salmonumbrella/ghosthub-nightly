@@ -17,7 +17,7 @@
   <a href="https://github.com/kenn-io/ghosthub-nightly/releases/latest">Latest Nightly</a>
 </p>
 
-**Automated Ghosthub nightly release artifacts.**
+**Automated nightly builds of Ghosthub, for trying changes before a stable release.**
 
 [Ghosthub](https://github.com/kenn-io/ghosthub) is a native Mac hub for local
 and remote terminal multiplexers such as tmux, Herdr, and Zellij. This
@@ -40,25 +40,28 @@ The source code lives in [kenn-io/ghosthub](https://github.com/kenn-io/ghosthub)
 - **Stay up to date.** Once installed, Ghosthub Nightly gets its updates from
   this repository's [update feed](https://github.com/kenn-io/ghosthub-nightly/releases/latest/download/appcast.xml),
   separate from the stable one.
-- **Go back to an earlier build.** Releases keep the current build and up to 29
-  before it.
+- **Go back to an earlier build.** Download an older DMG from
+  [releases](https://github.com/kenn-io/ghosthub-nightly/releases), which keep
+  the current build and up to 29 before it.
 - **Check what you downloaded.** Each release includes SHA-256 checksums and a
   [`channel.json`](https://github.com/kenn-io/ghosthub-nightly/releases/latest/download/channel.json)
-  with the source commit, build number, and build time.
+  with the source commit, build number, and build time. Checksums list the DMG
+  under its dated name; the `latest` DMG is the same file.
 
 ## Install
 
 You need an Apple Silicon Mac running macOS 15 or newer.
 
-A nightly replaces the stable app and shares its settings and saved state. Quit
-Ghosthub and back up that state first. Then follow the
-[nightly setup guide](https://github.com/kenn-io/ghosthub/blob/main/docs/release.md#enrolling-in-and-leaving-nightly),
-which lists what to back up and has a script that downloads the
-[latest DMG](https://github.com/kenn-io/ghosthub-nightly/releases/latest/download/Ghosthub_Nightly_latest_macos_arm64.dmg)
+A nightly replaces the stable app and shares its settings and saved state.
+Follow the [nightly setup guide](https://github.com/kenn-io/ghosthub/blob/main/docs/release.md#enrolling-in-and-leaving-nightly).
+It lists what to back up after you quit Ghosthub, then gives a script that
+downloads the [latest DMG](https://github.com/kenn-io/ghosthub-nightly/releases/latest/download/Ghosthub_Nightly_latest_macos_arm64.dmg)
 and checks its signature before you copy the app to **Applications**.
 
 To leave nightly, quit Ghosthub and reinstall the
 [latest stable release](https://github.com/kenn-io/ghosthub/releases/latest).
+Restore your backup only if the nightly changed your settings or saved state in
+a way stable can't use; the setup guide explains how.
 
 ## Report a problem
 
